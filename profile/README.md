@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/Janky-Development/.github/main/assets/banner.svg" alt="Janky Development" width="100%" />
 
-**we build plugins. they mostly work.** ✨
+**we build plugins. they mostly work.** ❄
 
 <a href="https://janky.fpp.wtf"><img src="https://img.shields.io/badge/-Website-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=f4c430" alt="Website" /></a>
 <a href="https://discord.gg/pzFQWA4TXq"><img src="https://img.shields.io/badge/-Discord-1a1b27?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord" /></a>
@@ -60,9 +60,9 @@ Janky Dev isn't a studio: no investors, no Jira board silently judging us. A sma
 | Repo | Language | Stars | Last push |
 | ---- | -------- | ----- | --------- |
 | [.github](https://github.com/Janky-Development/.github) | JavaScript | ⭐ 0 | today |
-| [Fake-Player-plugin-2.0](https://github.com/Janky-Development/Fake-Player-plugin-2.0) | Java | ⭐ 11 | 8 days ago |
-| [Janky-Paper](https://github.com/Janky-Development/Janky-Paper) | Java | ⭐ 0 | 14 days ago |
-| [Scripted-SMP-Core-Public](https://github.com/Janky-Development/Scripted-SMP-Core-Public) | - | ⭐ 0 | 14 days ago |
+| [Fake-Player-plugin-2.0](https://github.com/Janky-Development/Fake-Player-plugin-2.0) | Java | ⭐ 11 | 9 days ago |
+| [Janky-Paper](https://github.com/Janky-Development/Janky-Paper) | Java | ⭐ 0 | 15 days ago |
+| [Scripted-SMP-Core-Public](https://github.com/Janky-Development/Scripted-SMP-Core-Public) | - | ⭐ 0 | 15 days ago |
 
 ## 📊 Languages
 
@@ -70,7 +70,7 @@ Janky Dev isn't a studio: no investors, no Jira board silently judging us. A sma
 
 <div align="center">
 
-<!-- Last updated on Mon Nov 30 2026 18:08:51 GMT+0000 (Coordinated Universal Time) ;-;-->
-<sub>last updated 30th November 2026 using magic · <a href="https://github.com/Janky-Development">@Janky-Development</a></sub>
+<!-- Last updated on Tue Dec 01 2026 13:54:02 GMT+0000 (Coordinated Universal Time) ;-;-->
+<sub>last updated 1st December 2026 using magic · <a href="https://github.com/Janky-Development">@Janky-Development</a></sub>
 
 </div>
