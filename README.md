@@ -59,9 +59,9 @@ Janky Dev isn't a studio: no investors, no Jira board silently judging us. A sma
 
 | Repo | Language | Stars | Last push |
 | ---- | -------- | ----- | --------- |
+| [Fake-Player-plugin-2.0](https://github.com/Janky-Development/Fake-Player-plugin-2.0) | Java | ⭐ 11 | today |
 | [.github](https://github.com/Janky-Development/.github) | JavaScript | ⭐ 0 | today |
-| [Fake-Player-plugin-2.0](https://github.com/Janky-Development/Fake-Player-plugin-2.0) | Java | ⭐ 11 | 13 days ago |
-| [Janky-Paper](https://github.com/Janky-Development/Janky-Paper) | Java | ⭐ 0 | 18 days ago |
+| [Janky-Paper](https://github.com/Janky-Development/Janky-Paper) | Java | ⭐ 0 | 19 days ago |
 | [Scripted-SMP-Core-Public](https://github.com/Janky-Development/Scripted-SMP-Core-Public) | - | ⭐ 0 | 19 days ago |
 
 ## 📊 Languages
@@ -70,7 +70,7 @@ Janky Dev isn't a studio: no investors, no Jira board silently judging us. A sma
 
 <div align="center">
 
-<!-- Last updated on Sat Dec 05 2026 00:33:09 GMT+0000 (Coordinated Universal Time) ;-;-->
+<!-- Last updated on Sat Dec 05 2026 15:05:39 GMT+0000 (Coordinated Universal Time) ;-;-->
 <sub>last updated 5th December 2026 using magic · <a href="https://github.com/Janky-Development">@Janky-Development</a></sub>
 
 </div>
