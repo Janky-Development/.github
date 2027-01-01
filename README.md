@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="Janky Development" width="100%" />
 
-**we build plugins. they mostly work.** ❄
+**we build plugins. they mostly work.** ✨
 
 <a href="https://janky.fpp.wtf"><img src="https://img.shields.io/badge/-Website-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=f4c430" alt="Website" /></a>
 <a href="https://discord.gg/pzFQWA4TXq"><img src="https://img.shields.io/badge/-Discord-1a1b27?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord" /></a>
@@ -62,7 +62,7 @@ Janky Dev isn't a studio: no investors, no Jira board silently judging us. A sma
 | [.github](https://github.com/Janky-Development/.github) | JavaScript | ⭐ 0 | today |
 | [Fake-Player-plugin-2.0](https://github.com/Janky-Development/Fake-Player-plugin-2.0) | Java | ⭐ 12 | 4 days ago |
 | [Scripted-SMP-Core-Public](https://github.com/Janky-Development/Scripted-SMP-Core-Public) | - | ⭐ 0 | 4 days ago |
-| [Janky-Paper](https://github.com/Janky-Development/Janky-Paper) | Java | ⭐ 0 | 7 days ago |
+| [Janky-Paper](https://github.com/Janky-Development/Janky-Paper) | Java | ⭐ 0 | 8 days ago |
 
 ## 📊 Languages
 
@@ -70,7 +70,7 @@ Janky Dev isn't a studio: no investors, no Jira board silently judging us. A sma
 
 <div align="center">
 
-<!-- Last updated on Thu Dec 31 2026 23:04:28 GMT+0000 (Coordinated Universal Time) ;-;-->
-<sub>last updated 31st December 2026 using magic · <a href="https://github.com/Janky-Development">@Janky-Development</a></sub>
+<!-- Last updated on Fri Jan 01 2027 05:03:18 GMT+0000 (Coordinated Universal Time) ;-;-->
+<sub>last updated 1st January 2027 using magic · <a href="https://github.com/Janky-Development">@Janky-Development</a></sub>
 
 </div>
